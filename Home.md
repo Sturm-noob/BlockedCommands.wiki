@@ -25,3 +25,11 @@ commands:
   
 **Пример:**
 ```(x > 1000) && (z > 1000) && (%world% = world_nether)``` - проверяет, находится ли игрок в аду на координатах больших 1000
+
+**API**  
+Получить экземпляр BlockedCommandsAPI - BlockedCommandsAPI.getBlockedCommandsAPI()  
+Создать контекст:  
+  создайте класс, реализующий интерфейс Context  
+  метод onContextRequest должен возвращать true, если команда должна быть заблокирована  
+  создайте экземпляр BlockedCommand через BlockedCommand.parseFromString("/mycommand")  
+  используйте методы экземпляра BlockedCommandsAPI для регистрации контекста команды и задания сообщения
