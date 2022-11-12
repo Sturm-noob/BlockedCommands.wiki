@@ -9,6 +9,12 @@ commands:
   "gamemode 1":
     contexts: [firstContext, secondContext]
     message: "Command blocked"
+  "gamemode 2":
+    contexts: [firstContext]
+    message:
+      secondContext: "message"
+      firstContext: "other message"
+      default: "first context is always true"
 ```
 
 ## Заполнители
